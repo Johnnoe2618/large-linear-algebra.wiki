@@ -11,6 +11,7 @@ A matrix representation using an Array of Arrays representation, where each non-
 | **Data Manipulation**||
 | void reserve_per_row(columns)| Pre-allocates/Reserves a number of columns per row. This should be used before inserting elements to reduce re-allocating repeatedly. |
 | void set_dimensions(rows, columns)| Truncates or expands the matrix to fit the dimensions. |
+| Vector2i get_dimensions() | Returns a Vector2i, with x = row_number, y = column_number of the matrix. |
 | void set_element(row, column, value)| Inserts a non-zero element into the matrix. This is most efficient inserting left-to-right, as appending to the end of a vector does not require array rotations to make space. |
 | double get_element(row, column)| Returns the element if it is non-zero. Otherwise returns zero. |
 | SparseMatrix transposed() | Returns the transposed version of the matrix. |
