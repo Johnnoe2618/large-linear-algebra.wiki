@@ -17,6 +17,7 @@ A matrix representation using an Array of Arrays representation, where each non-
 | SparseMatrix clone() | Returns an identical copy of the matrix. |
 | Array[SparseMatrixCoordinate] to_coordinate_array() | Creates an array of tuples (row, column, value), representing the non-zeros of the matrix. |
 | DenseMatrix to_dense() | Returns the matrix as a DenseMatrix, with all zeros and non-zeros being populated. |
+| *Algebra Methods*||
 | SparseMatrix multiply_sparse(other) | Multiplies itself with another SparseMatrix, with the other on the RHS, returning a SparseMatrix. |
 | DenseMatrix multiply_sparse_to_dense(other) | Multiplies itself with another SparseMatrix, but the return value is in the DenseMatrix format. |
 | DenseMatrix multiply_dense(other) | Multiplies by a DenseMatrix, returning a DenseMatrix. |
